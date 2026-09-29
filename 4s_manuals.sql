@@ -21,12 +21,20 @@ SET time_zone = "+00:00";
 --
 -- Database: `4s_manuals`
 --
+CREATE DATABASE IF NOT EXISTS `4s_manuals`;
+USE `4s_manuals`;
 
 -- --------------------------------------------------------
 
 --
 -- Dumping data for table `brands`
 --
+CREATE TABLE IF NOT EXISTS `brands` (
+    `id` INT AUTO_INCREMENT PRIMARY KEY,
+    `name` VARCHAR(255),
+    `created_at` TIMESTAMP NULL,
+    `updated_at` TIMESTAMP NULL
+);
 
 INSERT INTO `brands` (`id`, `name`, `created_at`, `updated_at`) VALUES
 (1, 'BenQ', NULL, NULL),
@@ -78,6 +86,17 @@ INSERT INTO `brands` (`id`, `name`, `created_at`, `updated_at`) VALUES
 --
 -- Dumping data for table `manuals`
 --
+CREATE TABLE IF NOT EXISTS `manuals` (
+    `id` INT AUTO_INCREMENT PRIMARY KEY,
+    `brand_id` INT NOT NULL,
+    `name` VARCHAR(255) NOT NULL,
+    `filesize` INT,
+    `originUrl` VARCHAR(500),
+    `filename` VARCHAR(255),
+    `downloadedServer` VARCHAR(255),
+    `created_at` TIMESTAMP NULL,
+    `updated_at` TIMESTAMP NULL
+);
 
 INSERT INTO `manuals` (`id`, `brand_id`, `name`, `filesize`, `originUrl`, `filename`, `downloadedServer`, `created_at`, `updated_at`) VALUES
 (1, 1, '9H.L8PLB.QPA', 2234284, 'http://manualsonline.com/manuals/mfg/BenQ/9H.L8PLB.QPA.html', '84285170-664f-4a53-a9fd-21a8566b9df3.pdf', 'TransIP', NULL, NULL),
