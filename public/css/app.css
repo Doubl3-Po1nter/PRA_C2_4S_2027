@@ -549,6 +549,18 @@ footer {
     padding-bottom: 50px;
 }
 
+.placeholder {
+    padding: 0px 20px 20px 20px;
+}
+
+.container h1 {
+    font-size: 60px;
+}
+.row {
+    justify-content: center;
+    background-color: lightgrey;
+}
+
 .container,
 .container-fluid,
 .container-xl,
