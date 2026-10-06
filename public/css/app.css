@@ -553,6 +553,10 @@ footer {
     padding: 0px 20px 20px 20px;
 }
 
+.row {
+    justify-content: center;
+}
+
 .container,
 .container-fluid,
 .container-xl,
@@ -10044,3 +10048,5 @@ a.text-dark:hover, a.text-dark:focus {
     color: #ccc;
     content: "/ ";
 }
+
+
