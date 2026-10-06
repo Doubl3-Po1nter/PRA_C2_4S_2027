@@ -541,20 +541,12 @@ footer {
     line-height: 10px;
 }
 
-.copyright-section {
-    padding: 0px 20px 20px 20px;
-}
-
 .text-section {
-    padding: 0px 20px 20px 20px;
+    padding-bottom: 50px;
 }
 
-.placeholder {
-    padding: 0px 20px 20px 20px;
-}
-
-.row {
-    justify-content: center;
+.copyright-section {
+    padding-bottom: 50px;
 }
 
 .container,
@@ -592,7 +584,7 @@ footer {
 }
 .row {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: center;
     margin-right: -15px;
     margin-left: -15px;
 }
