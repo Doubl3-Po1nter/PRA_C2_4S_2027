@@ -1,5 +1,5 @@
 @import url(https://fonts.googleapis.com/css?family=Nunito);
-@charset "UTF-8";
+/* @charset "UTF-8"; */
 /*!
  * Bootstrap v4.6.0 (https://getbootstrap.com/)
  * Copyright 2011-2021 The Bootstrap Authors
@@ -532,6 +532,25 @@ pre code {
 .pre-scrollable {
     max-height: 340px;
     overflow-y: scroll;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    line-height: 10px;
+}
+
+.copyright-section {
+    padding: 0px 20px 20px 20px;
+}
+
+.text-section {
+    padding: 0px 20px 20px 20px;
+}
+
+.placeholder {
+    padding: 0px 20px 20px 20px;
 }
 
 .container,
