@@ -556,9 +556,13 @@ footer {
 .container h1 {
     font-size: 60px;
 }
+
 .row {
-    justify-content: center;
+    display: flex;
     background-color: lightgrey;
+    justify-content: center;
+    margin-right: -15px;
+    margin-left: -15px;
 }
 
 .container,
@@ -593,12 +597,6 @@ footer {
     .container-xl, .container-lg, .container-md, .container-sm, .container {
         max-width: 1140px;
     }
-}
-.row {
-    display: flex;
-    justify-content: center;
-    margin-right: -15px;
-    margin-left: -15px;
 }
 
 .no-gutters {
