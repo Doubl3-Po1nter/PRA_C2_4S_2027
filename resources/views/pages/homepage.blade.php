@@ -21,7 +21,7 @@
 
     <div class="container">
         <!-- Example row of columns -->
-        <div class="row">
+        <div class="row-body">
 
             @foreach ($brands->chunk($chunk_size) as $chunk)
                 <div class="col-md-4">

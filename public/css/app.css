@@ -536,7 +536,6 @@ pre code {
 
 footer {
     display: flex;
-    grid-template-columns: repeat(3, 1fr);;
     line-height: 1.3rem;
 }
 
@@ -568,6 +567,11 @@ footer {
     justify-content: center;
     margin-right: -15px;
     margin-left: -15px;
+}
+
+.row-body{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .container,
