@@ -535,10 +535,9 @@ pre code {
 }
 
 footer {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    line-height: 10px;
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);;
+    line-height: 1.3rem;
 }
 
 .text-section {
@@ -550,7 +549,13 @@ footer {
 }
 
 .placeholder {
-    padding: 0px 20px 20px 20px;
+    margin-left: 40px;
+    padding-bottom: 50px;
+    width: 300px;
+}
+
+.placeholder p{
+    line-height: 1.3rem;
 }
 
 .container h1 {
