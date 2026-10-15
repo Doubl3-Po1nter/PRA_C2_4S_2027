@@ -40,9 +40,9 @@
 
 
         </div>
-        <div class="row">
+        {{-- <div class="row">
             <x-footer :name="$name" :age="$age" :course="$course" />
-        </div>
+        </div> --}}
 
     </div>
 

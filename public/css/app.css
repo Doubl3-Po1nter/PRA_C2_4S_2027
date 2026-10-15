@@ -574,6 +574,24 @@ footer {
     grid-template-columns: repeat(3, 1fr);
 }
 
+
+.button {
+    display: flex;
+    width: 63px;
+    padding: 4px 10px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
 .container,
 .container-fluid,
 .container-xl,
