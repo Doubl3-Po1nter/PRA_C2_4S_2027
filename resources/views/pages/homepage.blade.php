@@ -1,4 +1,4 @@
-<x-layouts.app :name="$name" :age="$age" :course="$course">
+<x-layouts.app :name="$footerName" :age="$age" :course="$course">
 
     <x-slot:introduction_text>
         <p><img src="img/afbl_logo.png" align="right" width="100"

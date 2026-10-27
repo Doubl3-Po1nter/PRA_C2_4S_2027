@@ -1,3 +1,9 @@
+@props([
+    'name' => 'Hannes',
+    'age' => 18,
+    'course' => 'Software Development'
+])
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -40,9 +46,9 @@
 
 
         </div>
-        {{-- <div class="row">
-            <x-footer :name="$name" :age="$age" :course="$course" />
-        </div> --}}
+        <div class="row">
+            <x-footer :footer-name="$name" :age="$age" :course="$course" />
+        </div>
 
     </div>
 

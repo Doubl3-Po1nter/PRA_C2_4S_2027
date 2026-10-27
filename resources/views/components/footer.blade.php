@@ -1,6 +1,8 @@
+@props(['footerName', 'age', 'course'])
+
 <footer>
     <div class="text-section">
-        <p>Naam: {{ $name }}</p>
+        <p>Naam: {{ $footerName }}</p>
         <p>Leeftijd: {{ $age }}</p>
         <p>Opleiding: {{ $course }}</p>
     </div>
