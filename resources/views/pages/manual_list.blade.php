@@ -27,8 +27,11 @@
                 alt="{{ $manual->name }}" title="{{ $manual->name }}">{{ $manual->name }}</a>
             ({{ $manual->filesize_human_readable }})
         @else
-            <a class="button" href="{{ $manual->url }}" target="new" alt="{{ $manual->name }}"
-                title="{{ $manual->name }}">{{ $manual->name }}</a>
+            <a class="button"
+                href="/{{ $brand->id }}/{{ $brand->getNameUrlEncodedAttribute() }}/{{ $manual->id }}/"
+                target="_blank">
+                {{ $manual->name }}
+            </a>
         @endif
 
         <br />
