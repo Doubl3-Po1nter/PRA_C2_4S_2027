@@ -22,5 +22,8 @@ return [
 'view_manual' => "Bekijk direct je handleiding",
 'view_manual_alt' => "Bekijk direct je handleiding",
 'all_brands' => "Alle merken",
-
+'top_10' => 'Top 10 meest bekeken handleidingen',
+'top_5' => 'Top 5 meest bekeken handleidingen van :brand',
+'views' => ':count keer bekeken',
+'no_manuals' => 'Geen handleidingen gevonden.',
 ];

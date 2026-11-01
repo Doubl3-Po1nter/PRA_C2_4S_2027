@@ -3,10 +3,22 @@
         <div class="navbar-header mr-auto">
             <a class="navbar-brand" href="/" title="{{ __('misc.home_alt') }}">{{ __('misc.homepage_title') }}</a>
         </div>
+        <div class="language-switch">
+            <a href="/language/nl/" class="{{ app()->getLocale() == 'nl' ? 'active' : '' }}">
+                NL
+            </a>
+
+            <a href="/language/en/" class="{{ app()->getLocale() == 'en' ? 'active' : '' }}">
+                EN
+            </a>
+        </div>
+        <a class="nav-link text-white" href="{{ route('categories.index') }}">
+            Categorieën
+        </a>
         <div id="navbar" class="form-inline">
 
             <script>
-                (function () {
+                (function() {
                     var cx = 'partner-pub-6236044096491918:8149652050';
                     var gcse = document.createElement('script');
                     gcse.type = 'text/javascript';

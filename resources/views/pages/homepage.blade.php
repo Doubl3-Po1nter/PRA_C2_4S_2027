@@ -36,7 +36,7 @@
     </nav>
 
     <section class="top-manuals">
-        <h2>Top 10 meest bekeken handleidingen</h2>
+        <h2>{{ __('misc.top_10') }}</h2>
 
         <ol>
             @forelse ($topManuals as $manual)
@@ -46,7 +46,7 @@
                         {{ $manual->name }}
                     </a>
 
-                    ({{ $manual->view_count }} keer bekeken)
+                    {{ __('misc.views', ['count' => $manual->view_count]) }}
                 </li>
             @empty
                 <li>Er zijn nog geen handleidingen.</li>

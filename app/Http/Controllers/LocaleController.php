@@ -9,14 +9,15 @@ class LocaleController extends Controller
     public function changeLocale($language_slug, Request $request)
     {
         // Allowed languages
-        $allowed_languages = array('nl','en');
+        $allowed_languages = ['nl', 'en'];
 
-        if( in_array($language_slug, $allowed_languages) )
-        {
-            $request->session()->put('locale', $language_slug);
+        if (!in_array($language_slug, $allowed_languages)) {
+            abort(404);
         }
 
-        return redirect()->route('home');
+        $request->session()->put('locale', $language_slug);
+
+        return redirect()->back();
     }
     /* public function changeLocale(Request $request)
     {

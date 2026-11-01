@@ -643,6 +643,30 @@ html {
     max-width: 100%;
 }
 
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 20px;
+}
+
+.language-switch a {
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.language-switch a:hover {
+    background-color: #555;
+}
+
+.language-switch a.active {
+    background-color: #007bff;
+    color: white;
+}
+
 @media (max-width: 767px) {
     .row-body {
         grid-template-columns: 1fr;

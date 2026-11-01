@@ -59,4 +59,9 @@ class Manual extends Model
 
         return $url; */
     }
+
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
 }

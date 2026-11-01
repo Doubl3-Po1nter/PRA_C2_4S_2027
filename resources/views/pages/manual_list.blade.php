@@ -20,7 +20,7 @@
     <p>{{ __('introduction_texts.type_list', ['brand' => $brand->name]) }}</p>
 
     <section class="top-manuals">
-        <h2>Top 5 meest bekeken handleidingen van {{ $brand->name }}</h2>
+        <h2>{{ __('misc.top_5', ['brand' => $brand->name]) }}</h2>
 
         <ol>
             @forelse ($topManuals as $manual)

@@ -22,5 +22,8 @@ return [
 'view_manual' => "Directly view your manual",
 'view_manual_alt' => "Directly view your manual",
 'all_brands' => "All brands",
-
+'top_10' => 'Top 10 most viewed manuals',
+'top_5' => 'Top 5 most viewed manuals from :brand',
+'views' => 'Viewed :count times',
+'no_manuals' => 'No manuals found.',
 ];
