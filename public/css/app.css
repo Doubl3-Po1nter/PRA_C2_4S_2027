@@ -606,6 +606,49 @@ footer {
     color: white;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+.alphabet-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    margin: 20px 0;
+    background-color: #e9ecef;
+    border-radius: 12px;
+}
+
+.alphabet-nav a {
+    padding: 5px 8px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.alphabet-nav a:hover {
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+}
+
+.alphabet-nav span {
+    padding: 5px 8px;
+    color: #aaa;
+}
+
+.row-body > .col-md-4 {
+    width: 100%;
+    max-width: 100%;
+}
+
+@media (max-width: 767px) {
+    .row-body {
+        grid-template-columns: 1fr;
+    }
+}
+
 .container,
 .container-fluid,
 .container-xl,
