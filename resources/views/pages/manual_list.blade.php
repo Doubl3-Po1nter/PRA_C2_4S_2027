@@ -19,6 +19,25 @@
 
     <p>{{ __('introduction_texts.type_list', ['brand' => $brand->name]) }}</p>
 
+    <section class="top-manuals">
+        <h2>Top 5 meest bekeken handleidingen van {{ $brand->name }}</h2>
+
+        <ol>
+            @forelse ($topManuals as $manual)
+                <li>
+                    <a href="/{{ $brand->id }}/{{ $brand->getNameUrlEncodedAttribute() }}/{{ $manual->id }}/"
+                        target="_blank">
+                        {{ $manual->name }}
+                    </a>
+
+                    ({{ $manual->view_count }} keer bekeken)
+                </li>
+            @empty
+                <li>Geen handleidingen gevonden.</li>
+            @endforelse
+        </ol>
+    </section>
+
 
 
     @foreach ($manuals as $manual)
