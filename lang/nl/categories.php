@@ -1,0 +1,36 @@
+<?php
+
+return [
+    'title' => 'Productcategorieën',
+    'nav' => 'Categorieën',
+    'choose_brand' => 'Kies een merk',
+    'models' => 'Modellen',
+    'back_to_categories' => 'Terug naar categorieën',
+    'back_to_category' => 'Terug naar :category',
+    'no_categories' => 'Geen categorieën gevonden.',
+    'no_brands' => 'Geen merken gevonden.',
+
+    'names' => [
+        'Telefoons' => 'Telefoons',
+        'Televisies' => 'Televisies',
+        'Wasmachines' => 'Wasmachines',
+        'Computers' => 'Computers',
+        'Monitoren' => 'Monitoren',
+        'Navigatie en GPS' => 'Navigatie en GPS',
+        'Maritieme elektronica' => 'Maritieme elektronica',
+        'Landbouwmachines' => 'Landbouwmachines',
+        'Motoren en machines' => 'Motoren en machines',
+        'Auto-onderdelen' => 'Auto-onderdelen',
+        'Werkplaatsapparatuur' => 'Werkplaatsapparatuur',
+        'Gitaarpedalen en effecten' => 'Gitaarpedalen en effecten',
+        'Muziekinstrumenten' => 'Muziekinstrumenten',
+        'Audiomixers' => 'Audiomixers',
+        'Audio en speakers' => 'Audio en speakers',
+        'Printers' => 'Printers',
+        'Vaste telefoons' => 'Vaste telefoons',
+        'Computeraccessoires' => 'Computeraccessoires',
+        'Elektrotechniek' => 'Elektrotechniek',
+        'Laptops' => 'Laptops',
+        'Optiek en telescopen' => 'Optiek en telescopen',
+    ],
+];

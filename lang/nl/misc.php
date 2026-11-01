@@ -26,4 +26,9 @@ return [
 'top_5' => 'Top 5 meest bekeken handleidingen van :brand',
 'views' => ':count keer bekeken',
 'no_manuals' => 'Geen handleidingen gevonden.',
+'name' => 'Naam',
+'age' => 'Leeftijd',
+'course' => 'Opleiding',
+'address' => 'Adres',
+'language' => 'Taal',
 ];

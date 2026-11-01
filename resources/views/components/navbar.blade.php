@@ -13,7 +13,7 @@
             </a>
         </div>
         <a class="nav-link text-white" href="{{ route('categories.index') }}">
-            Categorieën
+            {{ __('categories.nav') }}
         </a>
         <div id="navbar" class="form-inline">
 

@@ -1,16 +1,17 @@
+
 <x-layouts.app>
-    <h1>Productcategorieën</h1>
+    <h1>{{ __('categories.title') }}</h1>
 
     <div class="brands-grid">
         <ul>
             @forelse ($categories as $category)
                 <li>
                     <a href="{{ route('categories.show', $category) }}">
-                        {{ $category->name }}
+                        {{ __('categories.names.' . $category->name) }}
                     </a>
                 </li>
             @empty
-                <li>Geen categorieën gevonden.</li>
+                <li>{{ __('categories.no_categories') }}</li>
             @endforelse
         </ul>
     </div>

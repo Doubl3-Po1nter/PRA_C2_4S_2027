@@ -2,12 +2,12 @@
 
 <footer>
     <div class="text-section">
-        <p>Naam: {{ $footerName }}</p>
-        <p>Leeftijd: {{ $age }}</p>
-        <p>Opleiding: {{ $course }}</p>
+        <p>{{ __('misc.name') }}: {{ $footerName }}</p>
+        <p>{{ __('misc.age') }}: {{ $age }}</p>
+        <p>{{ __('misc.course') }}: {{ $course }}</p>
     </div>
     <div class="placeholder">
-        <p>Addres: 3828 Piermont Drive NE, Albuquerque, New Mexico 87111</p>
+        <p>{{ __('misc.address') }}: 3828 Piermont Drive NE, Albuquerque, New Mexico 87111</p>
     </div>
     <div class="copyright-section">
         © {{ __('misc.copyright') }}

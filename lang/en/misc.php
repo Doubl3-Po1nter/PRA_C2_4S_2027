@@ -26,4 +26,9 @@ return [
 'top_5' => 'Top 5 most viewed manuals from :brand',
 'views' => 'Viewed :count times',
 'no_manuals' => 'No manuals found.',
+'name' => 'Name',
+'age' => 'Age',
+'course' => 'Education',
+'address' => 'Address',
+'language' => 'Language',
 ];

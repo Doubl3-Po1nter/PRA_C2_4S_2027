@@ -1,12 +1,17 @@
 
 <x-layouts.app>
     <a href="{{ route('categories.show', $category) }}">
-        Terug naar {{ $category->name }}
+        {{ __('categories.back_to_category', [
+            'category' => __('categories.names.' . $category->name)
+        ]) }}
     </a>
 
-    <h1>{{ $category->name }} - {{ $brand->name }}</h1>
+    <h1>
+        {{ __('categories.names.' . $category->name) }}
+        - {{ $brand->name }}
+    </h1>
 
-    <h2>Modellen</h2>
+    <h2>{{ __('categories.models') }}</h2>
 
     <div class="brands-grid">
         <ul>

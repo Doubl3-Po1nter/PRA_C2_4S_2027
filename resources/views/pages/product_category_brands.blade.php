@@ -1,10 +1,11 @@
+
 <x-layouts.app>
     <a href="{{ route('categories.index') }}">
-        Terug naar categorieën
+        {{ __('categories.back_to_categories') }}
     </a>
 
-    <h1>{{ $category->name }}</h1>
-    <h2>Kies een merk</h2>
+    <h1>{{ __('categories.names.' . $category->name) }}</h1>
+    <h2>{{ __('categories.choose_brand') }}</h2>
 
     <div class="brands-grid">
         <ul>
@@ -15,7 +16,7 @@
                     </a>
                 </li>
             @empty
-                <li>Geen merken gevonden.</li>
+                <li>{{ __('categories.no_brands') }}</li>
             @endforelse
         </ul>
     </div>
